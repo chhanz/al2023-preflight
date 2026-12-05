@@ -1,5 +1,5 @@
 # repo: amazonlinux
-# generated: 2026-11-28T00:01:05Z for Amazon Linux release 2023.12.20261127
+# generated: 2026-12-05T00:00:13Z for Amazon Linux release 2023.12.20261204
 # regenerate: scripts/refresh-package-db.sh (run on an up-to-date AL2023 host)
 7zip
 7zip-reduced
@@ -2662,6 +2662,7 @@ kernel-livepatch-6.1.19-30.43
 kernel-livepatch-6.1.190-237.431
 kernel-livepatch-6.1.190-237.442
 kernel-livepatch-6.1.190-237.446
+kernel-livepatch-6.1.192-240.417
 kernel-livepatch-6.1.21-1.45
 kernel-livepatch-6.1.23-36.46
 kernel-livepatch-6.1.25-37.47
@@ -2708,6 +2709,7 @@ kernel-livepatch-6.12.113-138.209
 kernel-livepatch-6.12.114-139.210
 kernel-livepatch-6.12.115-140.210
 kernel-livepatch-6.12.115-140.213
+kernel-livepatch-6.12.116-143.222
 kernel-livepatch-6.12.20-23.97
 kernel-livepatch-6.12.22-27.96
 kernel-livepatch-6.12.23-29.97
@@ -2778,6 +2780,7 @@ kernel-livepatch-6.18.56-125.164
 kernel-livepatch-6.18.56-126.188
 kernel-livepatch-6.18.62-127.179
 kernel-livepatch-6.18.62-127.181
+kernel-livepatch-6.18.65-130.183
 kernel-livepatch-6.18.8-9.213
 kernel-livepatch-repo-cdn
 kernel-livepatch-repo-s3
@@ -4849,6 +4852,12 @@ nodejs24-full-i18n
 nodejs24-libs
 nodejs24-npm
 nodejs24-typescript
+nodejs26
+nodejs26-devel
+nodejs26-docs
+nodejs26-full-i18n
+nodejs26-libs
+nodejs26-npm
 nototools
 npm
 npth
@@ -14431,6 +14440,7 @@ v8-10.2-devel
 v8-11.3-devel
 v8-12.4-devel
 v8-13.6-devel
+v8-14.6-devel
 v8-devel
 vala
 vala-doc
