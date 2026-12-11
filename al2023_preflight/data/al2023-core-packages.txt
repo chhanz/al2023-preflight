@@ -1,5 +1,5 @@
 # repo: amazonlinux
-# generated: 2026-12-10T00:00:12Z for Amazon Linux release 2023.12.20261209
+# generated: 2026-12-11T00:00:12Z for Amazon Linux release 2023.12.20261210
 # regenerate: scripts/refresh-package-db.sh (run on an up-to-date AL2023 host)
 7zip
 7zip-reduced
@@ -2677,6 +2677,7 @@ kernel-livepatch-6.1.190-237.442
 kernel-livepatch-6.1.190-237.446
 kernel-livepatch-6.1.192-240.417
 kernel-livepatch-6.1.193-244.420
+kernel-livepatch-6.1.193-244.421
 kernel-livepatch-6.1.21-1.45
 kernel-livepatch-6.1.23-36.46
 kernel-livepatch-6.1.25-37.47
@@ -2725,6 +2726,7 @@ kernel-livepatch-6.12.115-140.210
 kernel-livepatch-6.12.115-140.213
 kernel-livepatch-6.12.116-143.222
 kernel-livepatch-6.12.120-145.218
+kernel-livepatch-6.12.120-145.219
 kernel-livepatch-6.12.20-23.97
 kernel-livepatch-6.12.22-27.96
 kernel-livepatch-6.12.23-29.97
@@ -2797,6 +2799,7 @@ kernel-livepatch-6.18.62-127.179
 kernel-livepatch-6.18.62-127.181
 kernel-livepatch-6.18.65-130.183
 kernel-livepatch-6.18.65-133.194
+kernel-livepatch-6.18.65-133.195
 kernel-livepatch-6.18.8-9.213
 kernel-livepatch-repo-cdn
 kernel-livepatch-repo-s3
